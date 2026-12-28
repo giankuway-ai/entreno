@@ -1,5 +1,5 @@
 // En el gym no hay PC ni a veces señal: la app abre siempre desde el celular y se actualiza por detrás.
-const C = 'entreno-17', F = ['/', 'estilo.css', 'app.js', 'camara.js', 'tablero.js', 'onest.woff2', 'entreno.webmanifest', 'cumbre-192.png'];
+const C = 'entreno-18', F = ['/', 'estilo.css', 'app.js', 'camara.js', 'tablero.js', 'onest.woff2', 'entreno.webmanifest', 'cumbre-192.png'];
 const CAM = 'entreno-cam-1';  // lo que necesita la cámara pesa 30 MB: se baja al usarla y queda entre versiones. Si cambia un cam-*, sube este número
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(C).then(c => c.addAll(F))); });
 self.addEventListener('activate', e => e.waitUntil((async () => { for (const k of await caches.keys()) if (k !== C && k !== 'entreno-llega' && k !== CAM) await caches.delete(k); await self.clients.claim(); })()));

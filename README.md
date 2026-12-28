@@ -26,7 +26,7 @@ Las imágenes son de un corredor inventado.
 
 <p align="center"><img src="docs/tablero.webp" alt="El tablero: metas con su fecha estimada, el año día por día, el mapa de rutas y lo que viene" width="860"></p>
 
-- **Hacia tus metas:** tu mejor marca y cuándo llegarías si sigues así.
+- **Hacia tus metas:** tu mejor marca y cuándo llegarías si cumples el plan.
 - **Tu año:** cada día entrenado y lo que toca las próximas semanas.
 - **Por dónde entrenas:** todas tus rutas y lugares en un solo mapa.
 - **Tu cuerpo:** pasos, sueño, calorías y pulso de tu reloj, con todo su historial.
