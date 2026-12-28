@@ -1,0 +1,119 @@
+{
+ "turno": [
+  "R"
+ ],
+ "nombres": {
+  "R": "dominadas y correr"
+ },
+ "metas": {
+  "Dominadas": 50,
+  "Fondos": 100,
+  "Correr": 21
+ },
+ "dias": {
+  "R": [
+   {
+    "n": "Dominadas",
+    "base": 0,
+    "inc": 2.5,
+    "series": 4,
+    "descanso": 120,
+    "corporal": true,
+    "max": 30
+   },
+   {
+    "n": "Correr",
+    "tipo": "corre",
+    "min": 20
+   },
+   {
+    "n": "Fondos",
+    "base": 0,
+    "inc": 2.5,
+    "series": 3,
+    "descanso": 120,
+    "corporal": true,
+    "max": 30,
+    "opcional": true
+   }
+  ],
+  "A": [
+   {
+    "n": "Sentadilla Smith",
+    "base": 40,
+    "inc": 2.5,
+    "series": 3,
+    "descanso": 150
+   },
+   {
+    "n": "Jalón neutro ancho",
+    "base": 40,
+    "inc": 2.5,
+    "series": 3,
+    "descanso": 120
+   },
+   {
+    "n": "Press inclinado",
+    "base": 30,
+    "inc": 2.5,
+    "series": 3,
+    "descanso": 150
+   },
+   {
+    "n": "Curl femoral",
+    "base": 20,
+    "inc": 2.5,
+    "series": 2,
+    "descanso": 90
+   }
+  ],
+  "B": [
+   {
+    "n": "Peso muerto rígido",
+    "base": 40,
+    "inc": 2.5,
+    "series": 3,
+    "descanso": 150
+   },
+   {
+    "n": "Remo bajo",
+    "base": 40,
+    "inc": 2.5,
+    "series": 3,
+    "descanso": 120
+   },
+   {
+    "n": "Fondos",
+    "base": 0,
+    "inc": 2.5,
+    "series": 3,
+    "descanso": 120,
+    "corporal": true
+   },
+   {
+    "n": "Prensa",
+    "base": 80,
+    "inc": 5,
+    "series": 2,
+    "descanso": 150
+   }
+  ],
+  "M": [
+   {
+    "n": "Dominadas",
+    "base": 0,
+    "inc": 2.5,
+    "series": 3,
+    "descanso": 60,
+    "corporal": true,
+    "max": 30
+   },
+   {
+    "n": "Correr",
+    "tipo": "corre",
+    "min": 10,
+    "opcional": true
+   }
+  ]
+ }
+}

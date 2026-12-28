@@ -1,0 +1,10 @@
+__pycache__/
+# Nada de nadie: los datos viven en ~/.local/share/entreno
+CLAUDE.local.md
+*.db
+/plan.json
+agenda.json
+aviso.json
+config.json
+secreto
+copias/
